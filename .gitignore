@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+raw/
+datasets/
+models/
+results/
+test/
+*.pt
+*.pth
+scripts/custom_data.yaml
